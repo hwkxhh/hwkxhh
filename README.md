@@ -4,7 +4,7 @@
 
 I build LLM applications, then test them the way an attacker would. My work covers RAG pipelines, vector databases, agents and tool use, and defences against prompt injection and jailbreaks.
 
-I'm based in Nepal and studying for a BSc (Hons) in Computing (Software Engineering) at the University of Northampton. I'm open to remote AI Engineer and AI Security roles.
+I'm based in Nepal and hold a BSc (Hons) in Computing (Software Engineering) from the University of Northampton, with Second Class Upper honours. I'm open to remote AI Engineer and AI Security roles.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/dahal-bishal/)
 
@@ -30,7 +30,7 @@ Upload a document, ask questions about it, and open the exact passage behind eac
 
 | Project | What it does |
 |---|---|
-| **Refinex** (final-year project, in progress) | Cleans messy spreadsheet data and explains it in plain language, using FastAPI, PostgreSQL, Celery, Redis, MinIO and React |
+| **Refinex** (final-year project) | Cleans messy spreadsheet data and explains it in plain language, using FastAPI, PostgreSQL, Celery, Redis, MinIO and React |
 | **AI assistant for New Life Nepal** | Answers questions for a neurodevelopmental nonprofit from its own data, using Claude, RAG and a vector database |
 | **LLM red teaming** | Attacked my own RAG chatbot with prompt injection and multi-turn jailbreaks, documented what worked, then hardened it |
 | **Computer vision** | CNN-based vehicle detection, and hand-sign recognition trained on about 25,000 images |
