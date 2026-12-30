@@ -1,88 +1,55 @@
-# Hi, I'm Bishal (hwkxhh) 👋
+# Hi, I'm Bishal Dahal
 
-I'm a 3rd-year BSc (Hons) Computing student from Nepal who cares a lot about **real-world impact**, not just fancy buzzwords.
+**AI Engineer | AI Security & Red Teaming (Prompt Injection)**
 
-I split my time between:
-- **AI/ML & automation** – small, practical tools that actually save time
-- **Nonprofit systems** – data, reports, and tools for a neurodevelopmental NGO
-- **Prompt engineering** – using AI tools in a structured, professional way
+I build LLM applications, then test them the way an attacker would. My work covers RAG pipelines, vector databases, agents and tool use, and defences against prompt injection and jailbreaks.
 
----
+I'm based in Nepal and studying for a BSc (Hons) in Computing (Software Engineering) at the University of Northampton. I'm open to remote AI Engineer and AI Security roles.
 
-## What I Do
+[Connect with me on LinkedIn](https://www.linkedin.com/in/dahal-bishal/)
 
-### 🔹 AI / ML & Automation
-I like building small, focused projects instead of "big but empty" ones. Some examples:
-- Text summarization scripts
-- Simple sentiment analyzers
-- Keyword extraction for text/news
-- Cosine-similarity based recommenders
+## Featured projects
 
-Most of these are designed so they can be plugged into real workflows later (APIs, dashboards, or background jobs).
+### [Enterprise MCP Tool Gateway](https://github.com/hwkxhh/-Enterprise-MCP-Tool-Gateway)
 
-### 🔹 Data, Reports & Nonprofit Impact
-At **New Life Nepal (neurodevelopmental organization)** I’ve:
-- Designed and maintained **Excel-based data systems** for children and staff
-- Tracked long-term indicators (development, weight, behaviour, progress)
-- Built **charts** and visual reports for decision-making
-- Helped align tech tools with real nonprofit needs
+A gateway that stands between a team of AI agents and 18 company tools. It checks every call before it runs, and holds risky ones, such as refunds and password resets, until a person approves. A learning project in which all the data is invented.
 
-This is where my code and my values meet.
+- **Built with:** Python, the MCP Python SDK, Cedar policies, Starlette, and plain JavaScript and SVG for the live dashboard
+- **Security:** deny by default, a token and tool list for each agent, a second check after approval, and a hash-chained audit log that shows if a line was edited
+- **Tested with:** 55 automated tests, including an allowed and a denied case for every tool
 
-### 🔹 Prompt Engineering & AI Workflows
-I also work a lot with AI tools:
-- Structured prompts for **resumes, reports, documentation**
-- Repeatable prompt templates for content and workflows
-- Using AI to support (not replace) human work – especially in education and nonprofit contexts
+### [Chat with your documents](https://github.com/hwkxhh/multi-agent-orchestrator)
 
----
+Upload a document, ask questions about it, and open the exact passage behind each answer. If the document contradicts itself, the app shows both sides with their sources.
 
-## Tech Stack
+- **Built with:** Python, FastAPI, LangGraph, Qdrant and Claude
+- **Search:** heading-aware chunking, local embeddings, hybrid search (vector and BM25) and reranking
+- **Tested on a small set of invented documents:** 25 of 25 answers correct, and 10 of 10 prompt injection and related attacks blocked
 
-**Languages & Tools**
-- Python (scripts, small ML/NLP demos)
-- JavaScript / TypeScript basics
-- React fundamentals
-- HTML, CSS, basic PHP & SQL
+## Other work
 
-**Data & Analysis**
-- Excel-based systems
-- Power BI (beginner/learning)
-- Charts, trend tracking, simple dashboards
+| Project | What it does |
+|---|---|
+| **Refinex** (final-year project, in progress) | Cleans messy spreadsheet data and explains it in plain language, using FastAPI, PostgreSQL, Celery, Redis, MinIO and React |
+| **AI assistant for New Life Nepal** | Answers questions for a neurodevelopmental nonprofit from its own data, using Claude, RAG and a vector database |
+| **LLM red teaming** | Attacked my own RAG chatbot with prompt injection and multi-turn jailbreaks, documented what worked, then hardened it |
+| **Computer vision** | CNN-based vehicle detection, and hand-sign recognition trained on about 25,000 images |
 
-**Creative / Support**
-- Basic design (Photoshop, Canva, Illustrator)
-- Basic video editing (Premiere Pro, After Effects)
+## Skills
 
----
+- **AI engineering:** RAG, embeddings, vector databases, LangChain, LangGraph, multi-agent orchestration, tool use, Model Context Protocol (MCP)
+- **AI security:** agent access control, policy as code (Cedar), human approval, audit logging, direct and indirect prompt injection, jailbreaking, system prompt extraction, RAG poisoning, tool manipulation, input sanitization, system prompt hardening
+- **Languages and backend:** Python, TypeScript, Node.js, React, FastAPI
+- **Data and infrastructure:** PostgreSQL, Redis, Celery, MinIO, Docker, Git, CI/CD, pytest
 
-## Highlighted Mini Projects
+## Experience
 
-> These are intentionally small – designed to be clear, readable, and easy to extend.
+- **AI Developer & Application Security Tester, Mantrik Labs** (May 2026 to June 2026): worked on AI development for client websites and tools, and tested the team's sites for vulnerabilities before release.
+- **Secretary & Volunteer Management, New Life Nepal** (2022 to April 2026): coordinated volunteers, handled confidential records and built the organization's AI assistant.
 
-- **ai-mini-text-summarizer** – extractive summarizer for text files using simple NLP
-- **ai-mini-sentiment-cli** – tiny rule-based sentiment classifier from the command line
-- **ai-mini-news-keywords** – keyword extractor using TF-IDF for multiple documents
-- **ai-mini-cosine-recommender** – simple content-based recommender using cosine similarity
+## Certifications
 
-More will be added over time, including:
-- Data/Excel → Python/Power BI style tools for nonprofits
-- Automation scripts for reporting and tracking
-
----
-
-## Outside of Code
-
-- Secretary & volunteer management experience at **New Life Nepal**
-- Comfortable working with multidisciplinary teams (teachers, therapists, families)
-- Interested in mental health, education, and how tech can support them
-
----
-
-## Links
-
-- GitHub: https://github.com/hwkxhh
-- LinkedIn: https://www.linkedin.com/in/dahal-bishal/
-- New Life Nepal (NGO): https://newlifenepal.org.np
-
-If you work in AI, automation, or nonprofit tech and want to build something meaningful (not just hype), feel free to reach out.
+- Certified LLM Security Expert (CLLMSE), Red Team Leaders, 2026
+- ISC2 Certified in Cybersecurity (CC), 2026
+- AI Fluency for Nonprofits, Anthropic, 2026
+- AI Fundamentals and Data Literacy, DataCamp, 2026
